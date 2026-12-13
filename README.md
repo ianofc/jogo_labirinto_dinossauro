@@ -1,89 +1,111 @@
+# jogo_labirinto_dinossauro
+
+> *Integrante do ecossistema **MultiVerso IO · IO Santos Group** — documentação técnica mantida pelo **Agente CLIO** (`Pantheon IO · penta-spec-cli`).*
+
+<div align="center">
+
+**Jogo do Labirinto com Dinossauro**
+
+![Version](https://img.shields.io/badge/version-1.0.0-4f46e5)
+![Python](https://img.shields.io/badge/Python-3.11+-3776AB?logo=python&logoColor=white)
+![CLIO](https://img.shields.io/badge/CLIO_Docs-Pantheon_IO-059669)
+
+</div>
+
+---
+
+## 📖 Sumário
+
+- [Visão Geral](#-visão-geral)
+- [Arquitetura & Fluxo](#-arquitetura--fluxo)
+- [Stack & Tecnologias Reais](#-stack--tecnologias-reais)
+- [Estrutura de Pastas](#-estrutura-de-pastas)
+- [Documentação Completa (`docs/`)](#-documentação-completa-docs)
+- [Como Executar Localmente](#-como-executar-localmente)
+- [Testes & Qualidade](#-testes--qualidade)
+
+---
+
+## 🌟 Visão Geral
+
 Jogo do Labirinto com Dinossauro
 
-Este projeto é um jogo simples onde o jogador controla um dinossauro que deve atravessar um labirinto sem tocar nas paredes. O objetivo é guiar o dinossauro do ponto inicial (verde) até o ponto final (vermelho). Se o jogador vencer, será exibida uma mensagem com a opção de reiniciar ou sair.
+| Dimensão | Estado Mapeado no Repositório |
+| :--- | :--- |
+| **Stack Principal** | `Python` |
+| **Versão** | `1.0.0` |
+| **Base de Código** | `1` arquivo(s)-fonte · `0` arquivo(s) de teste |
+| **Containerização** | Execução local nativa |
+| **Endpoints / Scripts** | `0` rota(s) HTTP · `0` script(s) · `0` comando(s) CLI |
 
+---
 
-Requisitos
+## 🏗️ Arquitetura & Fluxo
 
-Para rodar o jogo, você precisa ter o Python e as bibliotecas do Pygame instalados. Abaixo estão os passos para instalar e configurar:
+```mermaid
+flowchart TB
+    USER["Usuário / Cliente / API"]
+    APP["jogo_labirinto_dinossauro"]
+    USER --> APP
+```
 
+---
 
-Instalação do Python
+## 🛠️ Stack & Tecnologias Reais
 
-Baixe o Python.
+| Categoria / Tecnologia | Status no Repositório |
+| :--- | :--- |
+| **Python** | Detectado nos manifestos e código-fonte real |
 
-Durante a instalação, selecione a opção "Add Python to PATH".
+---
 
+## 📁 Estrutura de Pastas
 
-Instalação de dependências
+```text
+jogo_labirinto_dinossauro/
+├── assets/
+│   └── images/
+├── dinossauro.png
+├── labirinto.py
+├── README.md
+└── requirementes.txt
+```
 
-Instale as dependências listadas no arquivo requirements.txt usando o pip:
+---
 
-pip install -r requirements.txt
+## 📚 Documentação Completa (`docs/`)
 
+| Guia | Descrição |
+| :--- | :--- |
+| [**docs/ARCHITECTURE.md**](docs/ARCHITECTURE.md) | Topologia do sistema, diagrama Mermaid, responsabilidades dos módulos e superfícies de integração. |
+| [**docs/CONTRIBUTING.md**](docs/CONTRIBUTING.md) | Fluxo de contribuição, padrões de commit e checklist de validação Zero-Trust. |
 
-Como Jogar
+---
 
-Execute o arquivo principal do jogo:
+## 💻 Como Executar Localmente
 
-python <nome_do_arquivo>.py
+### Python
 
-Use as setas do teclado para mover o dinossauro:
+```bash
+# 1. Crie e ative o ambiente virtual
+python -m venv .venv
+# Windows PowerShell: .venv\Scripts\Activate.ps1 | Linux/macOS: source .venv/bin/activate
 
-Seta para cima: move para cima.
+# 2. Instale as dependências
+pip install -r requirements.txt  # ou pip install -e .
+```
 
-Seta para baixo: move para baixo.
+---
 
-Seta para esquerda: move para a esquerda.
+## ✅ Testes & Qualidade
 
-Seta para direita: move para a direita.
+```bash
+pytest -v
+penta-spec doctor -p .
+```
 
+---
 
-Objetivo: Alcance o ponto final (quadrado vermelho) sem tocar nas paredes pretas.
-
-
-Se você vencer, uma mensagem aparecerá com as opções de:
-
-Reiniciar o jogo (pressione 1).
-
-Sair do jogo (pressione 2).
-
-
-Arquivos Principais
-
-<nome_do_arquivo>.py: Arquivo principal que contém o código do jogo.
-
-requirements.txt: Lista de dependências do projeto.
-
-dinossauro.png: Imagem do dinossauro usada como sprite.
-
-
-Regras do Jogo
-
-O dinossauro deve se mover apenas dentro dos caminhos livres (amarelos).
-
-Colisões com as paredes pretas resetam o movimento.
-
-Apenas um caminho garantido leva ao ponto final.
-
-
-Requisitos Técnicos
-
-Python 3.8 ou superior.
-
-Pygame 2.0 ou superior.
-
-
-Desenvolvimento Futuro
-
-Adicionar novos tipos de labirinto.
-
-Melhorar os gráficos e sons.
-
-Implementar níveis com dificuldade progressiva.
-
-
-Contato
-
-Caso tenha dúvidas ou sugestões, entre em contato.
-
+<div align="center">
+Desenvolvido por <b>IO Santos Group / MultiVerso IO</b> · Documentado pelo <b>Agente CLIO (Pantheon IO)</b> em 2026-12-13 23:20 UTC
+</div>
